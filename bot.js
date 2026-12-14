@@ -16,16 +16,16 @@ client.on('qr', (qr) => {
 });
 
 client.on('ready', () => {
-    console.log('¡El Bot de SOLtech está conectado y listo para atajar pedidos! 🧤🇦🇷');
+    console.log('¡El Bot de SOLtech está conectado y listo para atender pedidos!');
 });
 
 // Escuchamos los mensajes entrantes
 client.on('message', async (message) => {
     const texto = message.body.toLowerCase();
 
-    // Filtramos palabras clave de urgencia/mundial
-    if (texto.includes('promo') || texto.includes('partido') || texto.includes('mundial')) {
-        await message.reply('¡Hola! 🇦🇷 Qué bueno que nos escribís. Se viene el partido y estamos a full, pero no te vas a quedar afuera. Mirá todas las promos y pedí rapidísimo por acá: \n\n👉 https://tuservidor.com/promos-scaloneta');
+    // Filtramos palabras clave de promos
+    if (texto.includes('promo') || texto.includes('precio') || texto.includes('info')) {
+        await message.reply('¡Hola! Gracias por escribir a SOLtech. Mirá todas las promos y servicios acá: \n\n👉 https://landing-pages-sdm.vercel.app');
     } 
     // Pequeño comando de prueba
     else if (texto === '!ping') {
